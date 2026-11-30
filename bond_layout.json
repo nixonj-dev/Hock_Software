@@ -1,0 +1,110 @@
+{
+    "_layout_version": 1,
+    "elements": {
+        "shop_header": {
+            "top": 154.3,
+            "left": 106.7,
+            "width": 170.4,
+            "height": 14.8,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "center",
+            "border": false,
+            "text": "நியூ  ஜீவா அடகு கடை 9 மலையாண்டிதெரு மணப்பாறை  அடகுவைத்த ரசீது தொலைந்து விட்டது"
+        },
+        "intro_line": {
+            "top": 168.9,
+            "left": 26.0,
+            "width": 174.0,
+            "height": 10.0,
+            "font_size": 11,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "விவரம்     நான் மேற் கண்ட விலாசத்தில் நகை அடகு வைத்தேன்"
+        },
+        "loan_meta_line": {
+            "top": 178.6,
+            "left": 21.9,
+            "width": 178.2,
+            "height": 7.2,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "அடகு எண்:    {loan_no}        தேதி:  {loan_date}        எடை:   {total_weight}   கிராம்",
+            "header_font_size": 11,
+            "header_color": "#000000"
+        },
+        "metal_and_name": {
+            "top": 187.2,
+            "left": 26.8,
+            "width": 174.0,
+            "height": 10.0,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "நகை விவரம் ({loan_metal_tamil})          பெயர்:  {name}",
+            "header_font_size": 12,
+            "header_color": "#000000"
+        },
+        "item_table": {
+            "top": 195.6,
+            "left": 16.5,
+            "width": 175.6,
+            "height": 46.3,
+            "font_size": 10,
+            "color": "#000000",
+            "header_font_size": 10,
+            "header_color": "#000000",
+            "justify": "left",
+            "border": true,
+            "text": "[ ITEM TABLE ]"
+        },
+        "declaration_1": {
+            "top": 245.4,
+            "left": 12.9,
+            "width": 174.0,
+            "height": 26.0,
+            "font_size": 11,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "மேற்கண்ட நகைகளை அடகு வைத்து இருந்தேன். நான் அடகு வைத்த ரசீதை தொலைத்து விட்டேன்.எனவே மேற்கண்ட ரூ.100/ பத்திரத்தை ஆதாரமாக வைத்து கொண்டு.எனது நகையை திருப்பி தருமாறு  பணிவுடன்கேட்டுக்கொள்கிறேன்."
+        },
+        "sign_1": {
+            "top": 271.9,
+            "left": 154.9,
+            "width": 40.0,
+            "height": 10.0,
+            "font_size": 11,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "இப்படிக்கு"
+        },
+        "declaration_2": {
+            "top": 267.4,
+            "left": 11.4,
+            "width": 135.0,
+            "height": 14.0,
+            "font_size": 11,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "மேலும் என்னுடைய நகையை நல்ல நிலையில் சரிபார்த்து பொற்றுக்கொண்டேன்."
+        },
+        "aadhaar_line": {
+            "top": 283.6,
+            "left": 7.0,
+            "width": 115.0,
+            "height": 10.0,
+            "font_size": 11,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "AADHAR: {aadhaar}"
+        }
+    }
+}
