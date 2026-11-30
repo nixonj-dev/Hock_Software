@@ -1,0 +1,65 @@
+{
+    "top_loan": {
+        "top": 4.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "top_date": {
+        "top": 9.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "top_item": {
+        "top": 15.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "top_weight": {
+        "top": 28.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "top_non_kdm": {
+        "top": 4.0,
+        "left": 55.0,
+        "font_size": 10
+    },
+    "top_kdm": {
+        "top": 9.0,
+        "left": 55.0,
+        "font_size": 10
+    },
+    "bot_loan": {
+        "top": 44.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "bot_date": {
+        "top": 49.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "bot_item": {
+        "top": 55.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "bot_weight": {
+        "top": 68.0,
+        "left": 4.0,
+        "font_size": 10
+    },
+    "bot_non_kdm": {
+        "top": 44.0,
+        "left": 55.0,
+        "font_size": 10
+    },
+    "bot_kdm": {
+        "top": 49.0,
+        "left": 55.0,
+        "font_size": 10
+    },
+    "midline_y": 40.0,
+    "print_midline": true,
+    "last_input_loans": "SL-C-01890, GL-C-01965"
+}
