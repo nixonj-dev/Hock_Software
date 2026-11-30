@@ -1,0 +1,10 @@
+{
+    "top": 0.0,
+    "left": 0.0,
+    "font_size": 80,
+    "font_color": "#000000",
+    "font_family": "Zector",
+    "from_loan": "C-0010",
+    "to_loan": "C-0010",
+    "printer": "EPSON L3110 Series"
+}

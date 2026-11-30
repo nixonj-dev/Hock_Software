@@ -1,0 +1,39 @@
+{
+    "bg_image_path": "",
+    "print_due_date": true,
+    "form_no": {
+        "top": 47.5,
+        "left": 17.6,
+        "font_size": 12
+    },
+    "date": {
+        "top": 50.4,
+        "left": 58.2,
+        "font_size": 12
+    },
+    "amount": {
+        "top": 42.8,
+        "left": 64.3,
+        "font_size": 14
+    },
+    "name": {
+        "top": 62.2,
+        "left": 15.9,
+        "font_size": 12
+    },
+    "address": {
+        "top": 69.5,
+        "left": 13.5,
+        "font_size": 12
+    },
+    "items": {
+        "top": 78.4,
+        "left": 12.9,
+        "font_size": 11
+    },
+    "due_date": {
+        "top": 89.1,
+        "left": 66.8,
+        "font_size": 12
+    }
+}

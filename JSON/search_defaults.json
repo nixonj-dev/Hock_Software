@@ -1,0 +1,60 @@
+{
+    "last_active_place": "Default Loan Page",
+    "places": {
+        "Default Loan Page": {
+            "search_by": "Name",
+            "sort_by": "By Date",
+            "status_filter": "Active,OverDue",
+            "loan_type_filter": "All",
+            "outer_place_filter": "All",
+            "outer_status_filter": "All",
+            "outer_loan_type": "All",
+            "date_type": "Loan Date",
+            "from_date": "01/01/2015"
+        },
+        "Box Loan": {
+            "search_by": "Name",
+            "sort_by": "By Date",
+            "status_filter": "All",
+            "loan_type_filter": "All",
+            "outer_place_filter": "All",
+            "outer_status_filter": "All",
+            "outer_loan_type": "All",
+            "date_type": "Loan Date",
+            "from_date": "01/01/2015"
+        },
+        "Outer Loan": {
+            "search_by": "Loan No",
+            "sort_by": "By Date",
+            "status_filter": "All",
+            "loan_type_filter": "All",
+            "outer_place_filter": "All",
+            "outer_status_filter": "All",
+            "outer_loan_type": "All",
+            "date_type": "Transaction Date",
+            "from_date": "01/01/2015"
+        },
+        "Temp Loan": {
+            "search_by": "Serial No",
+            "sort_by": "By Date",
+            "status_filter": "All",
+            "loan_type_filter": "All",
+            "outer_place_filter": "All",
+            "outer_status_filter": "All",
+            "outer_loan_type": "All",
+            "date_type": "Transaction Date",
+            "from_date": "01/01/2015"
+        },
+        "Sale": {
+            "search_by": "Receipt No",
+            "sort_by": "By Date",
+            "status_filter": "All",
+            "loan_type_filter": "All",
+            "outer_place_filter": "All",
+            "outer_status_filter": "All",
+            "outer_loan_type": "All",
+            "date_type": "Sale Date",
+            "from_date": "01/01/2015"
+        }
+    }
+}

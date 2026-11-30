@@ -1,0 +1,198 @@
+{
+    "_layout_version": 3,
+    "elements": {
+        "top_cross": {
+            "top": 8.0,
+            "left": 108.0,
+            "width": 120.0,
+            "height": 12.0,
+            "font_size": 10,
+            "color": "#0000CC",
+            "justify": "center",
+            "border": false,
+            "text": "+\nபுனித சந்தியாகப்பர் துணை"
+        },
+        "main_title": {
+            "top": 23.2,
+            "left": 108.0,
+            "width": 130.0,
+            "height": 14.0,
+            "font_size": 18,
+            "color": "#f5010a",
+            "justify": "center",
+            "border": true,
+            "text": "பகிரங்க ஏல அறிவிப்பு"
+        },
+        "notice_date": {
+            "top": 13.7,
+            "left": 144.5,
+            "width": 55.0,
+            "height": 8.0,
+            "font_size": 11,
+            "color": "#f5010a",
+            "justify": "left",
+            "border": false,
+            "text": "தேதி: {current_date}",
+            "header_font_size": 11,
+            "header_color": "#f5010a"
+        },
+        "shop_address": {
+            "top": 44.0,
+            "left": 108.0,
+            "width": 125.0,
+            "height": 30.0,
+            "font_size": 13,
+            "color": "#000000",
+            "justify": "center",
+            "border": true,
+            "text": "நியூ ஜீவாஅன் கோ.,\nநகை அடகு கடை,\n9, மலையாண்டித் தெரு, நகைக்கடை சந்து,\nமணப்பாறை - 621-306."
+        },
+        "intro_text": {
+            "top": 78.0,
+            "left": 108.0,
+            "width": 175.0,
+            "height": 12.0,
+            "font_size": 9,
+            "color": "#000000",
+            "justify": "center",
+            "border": false,
+            "text": "தாங்கள் எங்களிடம் அடகுவைத்து மீட்கப்படாமலிருக்கும் கெடுவு கடந்த தங்கம், வெள்ளி நகைகளை\nரெவின்யூ டிவிசன் ஆபீஸர் (R.D.O) உத்திரவுடன்"
+        },
+        "warning_text": {
+            "top": 92.0,
+            "left": 108.0,
+            "width": 165.0,
+            "height": 16.0,
+            "font_size": 14,
+            "color": "#f5010a",
+            "justify": "center",
+            "border": false,
+            "text": "பகிரங்க ஏலம் விடப்படும் என்பதை அறியவும்.\nஇதுவே கடைசி அறிவிப்பு"
+        },
+        "points_text": {
+            "top": 106.0,
+            "left": 22.4,
+            "width": 172.0,
+            "height": 42.0,
+            "font_size": 10,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "I.     இதுவரை பல நோட்டீஸ்கள் அனுப்பியும் எந்தவித பதிலும் இல்லை.\n\nII.    இனியும் அலட்சியமாக இருந்தால் நாங்கள் பொறுப்பல்ல.\n\nIII.   ஏல நிபந்தனைகளை அனுசரிப்பதே முறை.\n\nIV.    புத்தக வடிவிலான கேட்லாக்தான் இது. இதுவே கடைசி கேட்லாக்.\n\nV.     ஏலம் விடப்பட்ட நகைகளை........................தேதிக்குப்பின் வந்து கேட்டால் அதற்கு நாங்கள் பொறுப்பல்ல.\n\nVI.    இதுவே நாங்கள் அனுப்பும் கடைசி நோட்டீஸ்."
+        },
+        "loan_table": {
+            "top": 162.4,
+            "left": 21.6,
+            "width": 176.1,
+            "height": 70.2,
+            "font_size": 10,
+            "color": "#000000",
+            "header_font_size": 10,
+            "header_color": "#0000CC",
+            "justify": "left",
+            "border": true,
+            "text": "[ LOAN TABLE ]"
+        },
+        "footer": {
+            "top": 232.0,
+            "left": 108.0,
+            "width": 175.0,
+            "height": 10.0,
+            "font_size": 11,
+            "color": "#DD0000",
+            "justify": "center",
+            "border": false,
+            "text": "குறிப்பு: வரும் பொழுது இந்த நோட்டிசை அவசியம் கொண்டு வர வேண்டும்."
+        },
+        "ack_title": {
+            "top": 260.7,
+            "left": 108.5,
+            "width": 120.0,
+            "height": 10.0,
+            "font_size": 11,
+            "color": "#0000CC",
+            "justify": "center",
+            "border": false,
+            "text": "பதிவு அஞ்சல்/ஒப்புதல் அட்டை"
+        },
+        "sender_title": {
+            "top": 279.9,
+            "left": 17.7,
+            "width": 75.0,
+            "height": 8.0,
+            "font_size": 13,
+            "color": "#f5010a",
+            "justify": "left",
+            "border": false,
+            "text": "அனுப்புனர்:"
+        },
+        "sender_details": {
+            "top": 292.3,
+            "left": 21.6,
+            "width": 85.0,
+            "height": 32.0,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "நியூ ஜீவா அன் கோ.,\nநகை அடகு கடை,\n9, மலையாண்டித் தெரு, நகைக்கடை சந்து,\nமணப்பாறை 621 306.\nMOB NO: 9787782533"
+        },
+        "receiver_title": {
+            "top": 275.3,
+            "left": 127.7,
+            "width": 60.0,
+            "height": 8.0,
+            "font_size": 13,
+            "color": "#f5010a",
+            "justify": "left",
+            "border": false,
+            "text": "பெறுநர்:"
+        },
+        "receiver_name": {
+            "top": 284.1,
+            "left": 138.0,
+            "width": 82.0,
+            "height": 18.0,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "திரு:\n{name} ,\n{father_name}"
+        },
+        "receiver_address": {
+            "top": 301.1,
+            "left": 137.4,
+            "width": 82.0,
+            "height": 16.0,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "{address},\n{post} - {pincode},"
+        },
+        "receiver_phone": {
+            "top": 314.0,
+            "left": 139.2,
+            "width": 82.0,
+            "height": 10.0,
+            "font_size": 12,
+            "color": "#000000",
+            "justify": "left",
+            "border": false,
+            "text": "Cell: {phone}"
+        },
+        "col_notice_date_1": {
+            "width": 85.0,
+            "height": 15.0,
+            "header_font_size": 10,
+            "header_color": "#0000CC",
+            "top": 144.5,
+            "left": 87.8,
+            "font_size": 11,
+            "color": "#f5010a",
+            "justify": "left",
+            "border": false,
+            "text": "{date}"
+        }
+    }
+}

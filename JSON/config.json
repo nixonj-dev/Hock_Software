@@ -1,0 +1,24 @@
+{
+    "regular_loan": {
+        "series_prefix": "-D-",
+        "last_number": 4529
+    },
+    "big_loan": {
+        "series_prefix": "-DD-",
+        "last_number": 6481
+    },
+    "box_loan": {
+        "series_prefix": "-A-",
+        "last_number": 75
+    },
+    "receipt_printer": "EPSON L3110 Series",
+    "card_printer": "EPSON L3110 Series",
+    "denom_printer": "None",
+    "outer_printer": "EPSON L3110 Series",
+    "letter_printer": "None",
+    "bond_printer": "EPSON L3110 Series",
+    "temp_loan": {
+        "series_prefix": "C",
+        "last_number": 343
+    }
+}
